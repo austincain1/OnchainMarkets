@@ -1,21 +1,21 @@
-# 2026-12-29
+# 2026-12-30
 
 ## Market list changes
 ```
-2026-12-28.json -> 2026-12-29.json
+2026-12-29.json -> 2026-12-30.json
 
 hl:abcd: no change (1 markets)
 hl:cash: no change (17 markets)
 hl:flx: no change (16 markets)
 hl:hyna: no change (25 markets)
-hl:io: 38 -> 40
-  NEW     (2): io:BYTEDANCE, io:DEEPSEEK
-
+hl:io: no change (40 markets)
 hl:km: no change (23 markets)
 hl:mkts: no change (24 markets)
 hl:para: no change (41 markets)
 hl:vntl: no change (15 markets)
-hl:xyz: no change (171 markets)
+hl:xyz: 171 -> 172
+  NEW     (1): xyz:ETCHED
+
 hyperliquid: no change (235 markets)
 lighter: no change (235 markets)
 variational: no change (600 markets)
@@ -27,43 +27,43 @@ variational: no change (600 markets)
 
 sym             lighter  hyperliqu    binance      bybit     spread      ann  flag
 ----------------------------------------------------------------------------------
-DRAM           -0.3792%          -    0.0000%   -0.3000%    0.3792%      415%/yr
-AVNT           -0.1416%   -0.0703%   -0.0128%    0.0100%    0.1516%      166%/yr  SIGN SPLIT
-FOLKS           0.0096%          -    0.1507%    0.0852%    0.1411%      154%/yr
-CAP             0.0096%          -    0.1263%    0.0100%    0.1167%      128%/yr
-DIA                   -          -   -0.4671%   -0.5802%    0.1131%      124%/yr
-ZHIPU          -0.1296%          -   -0.0274%   -0.0623%    0.1022%      112%/yr
-STRC           -0.0576%          -   -0.0208%   -0.1131%    0.0922%      101%/yr
-SKHYNIX               -   -0.1009%   -0.0089%   -0.0109%    0.0921%      101%/yr
-SHEIN           0.0032%          -          -    0.0845%    0.0813%       89%/yr
-SAMSUNG               -   -0.0809%    0.0000%   -0.0465%    0.0809%       89%/yr
-BMNR            0.0032%          -    0.0527%    0.0800%    0.0768%       84%/yr
-MEGA            0.0096%    0.0100%    0.0763%    0.0100%    0.0667%       73%/yr
-LIT             0.0096%   -0.0511%    0.0030%    0.0100%    0.0611%       67%/yr  SIGN SPLIT
-HYUNDAI               -   -0.0589%    0.0000%    0.0000%    0.0589%       65%/yr
-WLFI            0.0096%   -0.0156%   -0.0327%   -0.0477%    0.0573%       63%/yr  SIGN SPLIT
-AZTEC          -0.0416%    0.0100%   -0.0451%    0.0100%    0.0551%       60%/yr  SIGN SPLIT
-MINIMAX        -0.0648%          -   -0.0108%   -0.0574%    0.0540%       59%/yr
-2Z             -0.0400%    0.0100%    0.0097%    0.0100%    0.0500%       55%/yr  SIGN SPLIT
-STABLE         -0.0392%    0.0100%    0.0100%    0.0100%    0.0492%       54%/yr  SIGN SPLIT
-XPD             0.0272%    0.0248%    0.0459%    0.0000%    0.0459%       50%/yr
-ADA            -0.0104%   -0.0337%    0.0024%    0.0053%    0.0390%       43%/yr  SIGN SPLIT
-ASTER          -0.0288%    0.0100%    0.0100%    0.0100%    0.0388%       42%/yr  SIGN SPLIT
-S              -0.0280%   -0.0038%    0.0073%    0.0100%    0.0380%       42%/yr  SIGN SPLIT
-JTO            -0.0272%    0.0100%   -0.0023%    0.0100%    0.0372%       41%/yr  SIGN SPLIT
-WLD            -0.0488%   -0.0682%   -0.0310%   -0.0515%    0.0371%       41%/yr
+PRL             0.4968%          -    0.2282%    0.0100%    0.4868%      533%/yr
+STONK           0.3016%          -          -    0.0100%    0.2916%      319%/yr
+TAO            -0.2824%   -0.1662%   -0.0569%   -0.1158%    0.2255%      247%/yr
+BMNR            0.0032%          -    0.0977%    0.0501%    0.0945%      103%/yr
+EVAA            0.0912%          -    0.0218%    0.0100%    0.0812%       89%/yr
+FOLKS           0.0096%          -    0.0816%    0.0672%    0.0720%       79%/yr
+STRC           -0.0008%          -    0.0000%   -0.0687%    0.0687%       75%/yr
+SKHYNIX               -   -0.0683%    0.0000%    0.0000%    0.0683%       75%/yr
+BIO             0.0096%    0.0767%    0.0100%    0.0100%    0.0671%       73%/yr
+ONDO           -0.0096%   -0.0559%   -0.0024%    0.0100%    0.0659%       72%/yr  SIGN SPLIT
+ARC             0.0672%          -    0.0230%    0.0100%    0.0572%       63%/yr
+AVNT           -0.0848%   -0.0292%   -0.0334%   -0.0339%    0.0556%       61%/yr
+S              -0.0416%   -0.0089%   -0.0031%    0.0100%    0.0516%       57%/yr  SIGN SPLIT
+XPD             0.0480%    0.0218%    0.0513%    0.0000%    0.0513%       56%/yr
+DIA                   -          -   -0.1862%   -0.2370%    0.0509%       56%/yr
+ZRO             0.0096%    0.0595%    0.0100%    0.0100%    0.0499%       55%/yr
+1000BONK        0.0096%   -0.0396%    0.0100%   -0.0037%    0.0496%       54%/yr  SIGN SPLIT
+1000SHIB        0.0096%   -0.0350%   -0.0120%   -0.0043%    0.0446%       49%/yr  SIGN SPLIT
+NET             0.0040%          -    0.0407%    0.0000%    0.0407%       45%/yr
+HOOD            0.0520%    0.0323%    0.0215%    0.0119%    0.0401%       44%/yr
+MON            -0.0296%    0.0100%    0.0100%    0.0084%    0.0396%       43%/yr  SIGN SPLIT
+PAXG           -0.0288%    0.0100%    0.0100%    0.0094%    0.0388%       42%/yr  SIGN SPLIT
+SOXX                  -          -    0.0558%    0.0171%    0.0387%       42%/yr
+SYRUP           0.0096%    0.0474%    0.0100%    0.0100%    0.0378%       41%/yr
+CRCL            0.0168%    0.0286%    0.0368%    0.0000%    0.0368%       40%/yr
 
-52 symbols where one venue pays longs while another pays shorts:
-  AVNT, LIT, WLFI, AZTEC, 2Z, STABLE, ADA, ASTER, S, JTO, CRO, PENDLE, AAVE, DOT, GRAM, 1000PEPE, TAO, HYPE, FIL, POL, 1000BONK, ROBO, DRV, AERO, LTC, ETHFI, INJ, BNB, TRUMP, APT, PENGU, XPT, CC, PLTR, PAXG, DYDX, MON, AXS, PUMP, VIRTUAL
+30 symbols where one venue pays longs while another pays shorts:
+  ONDO, S, 1000BONK, 1000SHIB, MON, PAXG, DYDX, KAITO, HYPE, IBM, WLFI, LTC, PENGU, SPY, 1000PEPE, FIL, XRP, FF, ADA, AVAX, PLTR, VIRTUAL, UNI, XLM, TRUMP, APT, AAVE, AZTEC, DOT, SUI
 ```
 
 ## Builder-deployed markets
 ```
-hl:xyz        171 mkts  OI $ 4,564,258,516  24h $ 1,879,052,196
+hl:xyz        172 mkts  OI $ 4,288,226,094  24h $ 2,079,169,274
              XYZ100, TSLA, NVDA, GOLD, HOOD, INTC, PLTR, COIN, META, AAPL, MSFT, ORCL, GOOGL, AMZN, AMD, MU, SNDK, MSTR
-hl:io          40 mkts  OI $    76,933,577  24h $    44,273,041
+hl:io          40 mkts  OI $    76,390,776  24h $    45,188,216
              OAI, ANTH, SNDK, IONQ, NBIS, EWY, GPRO, SBE, TCNT, DRAM, PRL, XIAOMI, H100, MOONSHOT, NVDA, SKHX, AAPL, CRCL
-hl:para        41 mkts  OI $     9,772,138  24h $     3,584,661
+hl:para        41 mkts  OI $     9,763,250  24h $     4,041,414
              TOTAL2, OTHERS, BTCD, H100, AVGO, COHR, GLW, CRDO, LRCX, NET, STX, IREN, VST, TER, AAOI, 10Y, CIEN, NAVER
 hl:flx         16 mkts  OI $             0  24h $             0
              TSLA, NVDA, CRCL, COIN, XMR, GOLD, SILVER, OIL, GAS, BTC, COPPER, PALLADIUM, PLATINUM, USDE, USA500, USA100
@@ -80,18 +80,18 @@ hl:cash        17 mkts  OI $             0  24h $             0
 hl:mkts        24 mkts  OI $             0  24h $             0
              US500, BABA, EUR, USBOND, SMALL2000, USTECH, USENERGY, USOIL, TSLA, SILVER, GOLD, AAPL, GOOGL, SEMI, GLDMINE, NVDA, TENCENT, JPN225
 
-total 373 builder markets across 10 dexs
+total 374 builder markets across 10 dexs
 ```
 
 ## Offchain reference rates (FRED)
 ```
 OFFCHAIN REFERENCE RATES (FRED)
 
-  SOFR      4.22%  2026-12-28     +0bp   Secured Overnight Financing Rate (what a desk funds at)
-  DFF       4.14%  2026-12-25     +0bp   Effective fed funds
-  IORB      4.15%  2026-12-29     +0bp   Interest on reserve balances
-  DGS3MO    4.46%  2026-12-24     +0bp   3-month Treasury
-  DGS10     5.04%  2026-12-24     +1bp   10-year Treasury
+  SOFR      4.21%  2026-12-29     -1bp   Secured Overnight Financing Rate (what a desk funds at)
+  DFF       4.14%  2026-12-29     +0bp   Effective fed funds
+  IORB      4.15%  2026-12-31     +0bp   Interest on reserve balances
+  DGS3MO    4.47%  2026-12-29     -3bp   3-month Treasury
+  DGS10     5.07%  2026-12-29     +3bp   10-year Treasury
 ```
 
 ## Carry: funding vs borrow
@@ -100,43 +100,43 @@ PERP FUNDING (annualized from 8h feed) vs ONCHAIN BORROW
 
 asset        lighter  hyperliq   binance     bybit  aave brw  aave sup
 ----------------------------------------------------------------------
-BTC            10.5%     10.9%     10.9%      6.0%     0.00%     0.00%
-ETH             0.0%      2.5%      3.8%      5.5%     0.00%     0.00%
-SOL            10.5%     10.4%      0.3%     10.9%         -         -
-ENA            10.5%     10.9%      1.0%     10.9%         -         -
-HYPE           10.5%    -20.4%     -8.6%     -8.6%         -         -
-LINK           10.5%      9.1%     10.5%     10.9%     0.00%     0.00%
-AVAX           10.5%      1.4%      1.5%     10.9%         -         -
-DOGE           -1.8%      1.2%      8.3%      4.9%         -         -
+BTC            10.5%     10.9%      3.3%      7.5%     0.00%     0.00%
+ETH             0.9%     10.9%      9.0%     10.9%     0.00%     0.00%
+SOL            10.5%     10.9%     10.9%      5.2%         -         -
+ENA            10.5%     10.9%     10.9%     10.9%         -         -
+HYPE           10.5%    -25.3%     10.9%     -4.9%         -         -
+LINK           10.5%     10.9%     10.9%      7.8%     0.00%     0.00%
+AVAX            1.8%    -19.1%     -6.7%      3.6%         -         -
+DOGE            6.1%      5.9%     10.7%      1.4%         -         -
 
 STABLE BORROW COST (the cost of carrying a hedged position)
   aave   USDe     borrow  0.00%  supply  0.00%
-  aave   GHO      borrow  2.41%  supply  1.03%
+  aave   GHO      borrow  2.62%  supply  1.22%
   aave   USDT     borrow  2.81%  supply  1.43%
-  aave   RLUSD    borrow  3.68%  supply  2.92%
+  aave   RLUSD    borrow  3.66%  supply  2.89%
   aave   RLUSD    borrow  3.75%  supply  2.19%
   aave   USDC     borrow  3.96%  supply  2.82%
   aave   GHO      borrow  4.06%  supply  3.26%
   aave   GHO      borrow  4.08%  supply  3.30%
-  morpho    cbBTC/USDC    borrow  4.56%  lltv 0.86  $237,394,826
-  morpho     kBTC/PYUSD   borrow  4.20%  lltv 0.86  $138,476,089
-  morpho   wstETH/USDT    borrow  2.47%  lltv 0.86  $113,957,464
-  morpho     WETH/USDC    borrow  0.00%  lltv 0.92  $101,965,500
-  morpho     WBTC/USDC    borrow  4.50%  lltv 0.86  $80,411,064
-  morpho      PST/PYUSD   borrow  8.01%  lltv 0.86  $70,929,198
+  morpho    cbBTC/USDC    borrow  4.15%  lltv 0.86  $237,725,636
+  morpho     kBTC/PYUSD   borrow  4.20%  lltv 0.86  $138,504,237
+  morpho   wstETH/USDT    borrow  2.45%  lltv 0.86  $113,628,071
+  morpho     WETH/USDC    borrow  0.00%  lltv 0.92  $101,970,092
+  morpho     WBTC/USDC    borrow  4.26%  lltv 0.86  $79,379,869
+  morpho      PST/PYUSD   borrow  7.92%  lltv 0.86  $71,757,532
 
-OFFCHAIN BENCHMARK: SOFR 4.22% (2026-12-28)
-  BTC perp funding 10.51% vs SOFR 4.22%: spread +6.29pp over the offchain cost of money
+OFFCHAIN BENCHMARK: SOFR 4.21% (2026-12-29)
+  BTC perp funding 10.51% vs SOFR 4.21%: spread +6.30pp over the offchain cost of money
 
-BUILDER-DEPLOYED PERPS: 373 markets, 219 with volume today
-  xyz:XYZ100       OI $  725,231,730  funding     -8.3%/yr
-  xyz:ANT          OI $  711,997,292  funding    -20.3%/yr
-  xyz:SP500        OI $  580,295,802  funding     -3.6%/yr
-  xyz:NVDA         OI $  345,228,459  funding      5.5%/yr
-  xyz:GOLD         OI $  252,488,801  funding     17.3%/yr
-  xyz:GOOGL        OI $  232,527,972  funding      5.5%/yr
-  xyz:SKHX         OI $  173,896,402  funding   -110.4%/yr
-  xyz:SPCX         OI $  145,336,931  funding      5.5%/yr
-  xyz:DRAM         OI $  112,714,318  funding   -469.1%/yr
-  xyz:SILVER       OI $   91,383,181  funding      6.9%/yr
+BUILDER-DEPLOYED PERPS: 374 markets, 220 with volume today
+  xyz:ANT          OI $  676,683,718  funding    -17.3%/yr
+  xyz:XYZ100       OI $  633,984,031  funding      5.5%/yr
+  xyz:SP500        OI $  554,579,369  funding     -7.9%/yr
+  xyz:GOLD         OI $  275,903,314  funding     30.3%/yr
+  xyz:NVDA         OI $  271,353,323  funding      6.0%/yr
+  xyz:GOOGL        OI $  210,980,240  funding      5.5%/yr
+  xyz:SKHX         OI $  167,820,406  funding    -80.6%/yr
+  xyz:SPCX         OI $  135,772,945  funding      6.5%/yr
+  xyz:SILVER       OI $  101,050,207  funding     16.2%/yr
+  xyz:CL           OI $   96,633,129  funding      6.6%/yr
 ```
